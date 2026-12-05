@@ -69,34 +69,37 @@ endfunction
 " Palettes
 " --------
 
-let s:white       = { "gui": "#E8E8E3", "cterm": "255" }
+let s:white       = { "gui": "#E8E8E3", "cterm": "253" }
 let s:black       = { "gui": "#272822", "cterm": "232" }
 let s:lightblack  = { "gui": "#2D2E27", "cterm": "233" }
 let s:lightblack2 = { "gui": "#383a3e", "cterm": "233" }
-let s:darkblack   = { "gui": "#211F1C", "cterm": "235" }
-let s:grey        = { "gui": "#8F908A", "cterm": "242" }
-let s:lightgrey   = { "gui": "#575b61", "cterm": "238" }
-let s:darkgrey    = { "gui": "#64645e", "cterm": "235" }
-let s:warmgrey    = { "gui": "#75715E", "cterm": "243" }
-let s:warmgrey2    = { "gui": "#75715E", "cterm": "247" }
+let s:darkblack   = { "gui": "#211F1C", "cterm": "234" }
+let s:grey        = { "gui": "#8F908A", "cterm": "244" }
+let s:lightgrey   = { "gui": "#575b61", "cterm": "237" }
+let s:darkgrey    = { "gui": "#64645e", "cterm": "234" }
+let s:warmgrey    = { "gui": "#75715E", "cterm": "242" }
+let s:warmgrey2    = { "gui": "#75715E", "cterm": "246" }
 
 let s:pink        = { "gui": "#a91718", "cterm": "131" }
 let s:pink2        = { "gui": "#a91718", "cterm": "174" }
+let s:blue        = { "gui": "#a91718", "cterm": "67" }
 "let s:pink        = { "gui": "#a91718", "cterm": "159" }
 "let s:pink        = { "gui": "#a91718", "cterm": "152" }
 "let s:pink        = { "gui": "#a91718", "cterm": "95" }
 let s:green       = { "gui": "#A6E22D", "cterm": "194" }
 let s:green2     = { "gui": "#A6E22D", "cterm": "152" }
-let s:aqua        = { "gui": "#66d9ef", "cterm": "117" }
-"let s:aqua        = { "gui": "#66d9ef", "cterm": "159" }
+let s:aqua        = { "gui": "#66d9ef", "cterm": "195" }
+let s:aqua2        = { "gui": "#66d9ef", "cterm": "195" }
+let s:aqua3        = { "gui": "#66d9ef", "cterm": "117" }
 let s:yellow      = { "gui": "#E6DB74", "cterm": "230" }
 "let s:yellow      = { "gui": "#E6DB74", "cterm": "78" }
 let s:orange      = { "gui": "#FD9720", "cterm": "138" }
 "let s:orange      = { "gui": "#FD9720", "cterm": "225" }
 "let s:purple      = { "gui": "#ae81ff", "cterm": "181" }
 let s:purple      = { "gui": "#ae81ff", "cterm": "138" }
-"let s:purple        = { "gui": "#a91718", "cterm": "152" }
-"let s:purple     = { "gui": "#A6E22D", "cterm": "182" }
+"let s:purple2     = { "gui": "#A6E22D", "cterm": "182" }
+let s:purple2     = { "gui": "#A6E22D", "cterm": "103" }
+let s:purple3     = { "gui": "#A6E22D", "cterm": "146" }
 let s:red         = { "gui": "#e73c50", "cterm": "196" }
 let s:darkred     = { "gui": "#5f0000", "cterm": "52" }
 
@@ -272,6 +275,7 @@ call s:h("typescriptAmbientDeclaration",  { "fg": s:pink })
 call s:h("htmlTag",             { "fg": s:pink })
 call s:h("htmlEndTag",          { "fg": s:pink })
 call s:h("htmlTagName",         { "fg": s:white })
+call s:h("htmlSpecialTagName",         { "fg": s:pink, "format": "bold" })
 call s:h("htmlArg",             { "fg": s:green })
 call s:h("htmlSpecialChar",     { "fg": s:green })
 
@@ -333,3 +337,75 @@ call s:h("cStructure",                  { "fg": s:pink })
 call s:h("cStorageClass",               { "fg": s:pink })
 call s:h("cInclude",                    { "fg": s:green, "format": "bold" })
 call s:h("cDefine",                     { "fg": s:green, "format": "bold" })
+
+" elixir
+call s:h("elixirBlockDefinition",         { "fg": s:purple2 })
+call s:h("elixirDefine",                  { "fg": s:purple2 })
+call s:h("elixirPrivateDefine",           { "fg": s:purple2 })
+call s:h("elixirModuleDefine",            { "fg": s:purple2 })
+call s:h("elixirProtocolDefine",          { "fg": s:purple2 })
+call s:h("elixirImplDefine",              { "fg": s:purple2 })
+call s:h("elixirRecordDefine",            { "fg": s:purple2 })
+call s:h("elixirPrivateRecordDefine",     { "fg": s:purple2 })
+call s:h("elixirMacroDefine",             { "fg": s:purple2 })
+call s:h("elixirPrivateMacroDefine",      { "fg": s:purple2 })
+call s:h("elixirDelegateDefine",          { "fg": s:purple2 })
+call s:h("elixirOverridableDefine",       { "fg": s:purple2 })
+call s:h("elixirExceptionDefine",         { "fg": s:purple2 })
+call s:h("elixirCallbackDefine",          { "fg": s:purple2 })
+call s:h("elixirStructDefine",            { "fg": s:purple2 })
+call s:h("elixirExUnitMacro",             { "fg": s:purple2 })
+call s:h("elixirExUnitAssert",            { "fg": s:purple2 })
+call s:h("elixirModuleDeclarationMacro",  { "fg": s:purple2 })
+call s:h("elixirKeyword",                 { "fg": s:purple2 })
+call s:h("elixirInclude",                 { "fg": s:purple2 })
+call s:h("elixirModuleDeclaration",       { "fg": s:aqua2, "format": "italic" })
+call s:h("elixirAlias",                   { "fg": s:aqua2, "format": "italic" })
+call s:h("elixirAtom",                    { "fg": s:purple })
+call s:h("elixirNumber",                  { "fg": s:purple })
+call s:h("elixirBoolean",                 { "fg": s:purple })
+call s:h("elixirOperator",                { "fg": s:purple2 })
+call s:h("elixirFunctionDeclaration",     { "fg": s:green })
+call s:h("elixirVariable",                { "fg": s:white, "format": "bold" })
+call s:h("elixirStringDelimiter",         { "fg": s:yellow })
+call s:h("elixirInterpolationDelimiter",  { "fg": s:purple2, "format": "bold" })
+call s:h("elixirCharListDelimiter",       { "fg": s:yellow })
+call s:h("elixirDocStringDelimiter",      { "fg": s:grey })
+
+" python
+call s:h("pythonStatement",         { "fg": s:blue, "format": "bold" })
+call s:h("pythonFunction",         { "fg": s:green })
+call s:h("pythonConditional",         { "fg": s:purple })
+call s:h("pythonRepeat",         { "fg": s:purple })
+call s:h("pythonOperator",         { "fg": s:purple })
+call s:h("pythonException",         { "fg": s:purple })
+call s:h("pythonDecorator",         { "fg": s:blue, "format": "bold" })
+call s:h("pythonDecoratorName",         { "fg": s:white, "format": "bold" })
+call s:h("pythonAsync",         { "fg": s:blue  })
+call s:h("pythonInclude",         { "fg": s:purple })
+
+" rust
+call s:h("rustKeyword",         { "fg": s:purple2 })
+call s:h("rustFuncName",         { "fg": s:purple3 })
+call s:h("rustType",         { "fg": s:aqua, "format": "italic" })
+call s:h("rustStorage",         { "fg": s:pink })
+call s:h("rustSigil",         { "fg": s:pink })
+call s:h("rustStructure",         { "fg": s:pink })
+call s:h("rustCommentLine",         { "fg": s:grey })
+call s:h("rustCommentBlockDoc",         { "fg": s:grey })
+call s:h("rustCommentLineDoc",         { "fg": s:grey })
+call s:h("rustLifetime",         { "fg": s:purple, "format": "italic"})
+
+" go
+call s:h("goDeclaration",         { "fg": s:aqua3 })
+call s:h("goType",         { "fg": s:aqua, "format": "italic" })
+call s:h("goFunctionCall",         { "fg": s:aqua3 })
+call s:h("goRawString",         { "fg": s:aqua })
+call s:h("goFunction",         { "fg": s:green })
+call s:h("goDeclType",         { "fg": s:aqua3 })
+call s:h("goSignedInts",         { "fg": s:aqua, "format": "italic" })
+call s:h("goUnsignedInts",         { "fg": s:aqua, "format": "italic" })
+call s:h("goFloats",         { "fg": s:aqua, "format": "italic" })
+call s:h("goComplexes",         { "fg": s:aqua, "format": "italic" })
+call s:h("goVar",         { "fg": s:aqua3 })
+call s:h("goConst",         { "fg": s:aqua3 })

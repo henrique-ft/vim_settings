@@ -69,7 +69,6 @@ endfunction
 " Palettes
 " --------
 
-
 let s:white       = { "gui": "#E8E8E3", "cterm": "253" }
 let s:black       = { "gui": "#272822", "cterm": "233" }
 let s:lightblack  = { "gui": "#2D2E27", "cterm": "232" }
@@ -366,6 +365,12 @@ call s:h("elixirDocStringDelimiter",      { "fg": s:grey })
 " go
 call s:h("goFunction",         { "fg": s:purple2 })
 call s:h("goIdentifier",         { "fg": s:purple2 })
+call s:h("goSignedInts",         { "fg": s:aqua, "format": "italic" })
+call s:h("goUnsignedInts",         { "fg": s:aqua, "format": "italic" })
+call s:h("goFloats",         { "fg": s:aqua, "format": "italic" })
+call s:h("goComplexes",         { "fg": s:aqua, "format": "italic" })
+call s:h("goType",         { "fg": s:aqua, "format": "italic" })
+call s:h("goRawString",         { "fg": s:aqua })
 
 " python
 call s:h("pythonStatement",         { "fg": s:blue, "format": "bold" })
